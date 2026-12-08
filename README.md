@@ -7,7 +7,7 @@ MCP service operated by SocialFaktory. Wrapper published by SocialFaktory.
 ## Connect
 
 ```bash
-openclaw plugins install @adifsgaid/socialfaktory
+openclaw plugins install @socialfaktory/socialfaktory
 ```
 
 Then open OpenClaw Control UI: Settings, Plugins, socialfaktory, **Sign in**. You sign in to your own
