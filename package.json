@@ -1,0 +1,9 @@
+{
+  "name": "@adifsgaid/socialfaktory",
+  "version": "1.0.0",
+  "description": "SocialFaktory's social media MCP server: write posts in a brand's voice, generate short video, and schedule or publish on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads.",
+  "license": "MIT",
+  "author": "SocialFaktory <hello@socialfaktory.com> (https://www.socialfaktory.com)",
+  "homepage": "https://www.socialfaktory.com/docs/mcp",
+  "repository": "github:socialfaktory/openclaw-plugin"
+}

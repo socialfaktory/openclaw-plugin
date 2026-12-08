@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "socialfaktory": {
+      "url": "https://www.socialfaktory.com/mcp",
+      "description": "Sign in to your own SocialFaktory account from the plugin's page in OpenClaw Control UI (Settings, Plugins, socialfaktory, Sign in). On SocialFaktory's consent screen you choose what the agent may do (read, generate, publish), pin it to one brand if you like, cap what it may spend each month and choose when the access expires. Reading spends no credits. Generating spends your account's credits, and the bundled skill tells the agent to show the price and get your agreement first. Scheduling, publishing and generating need a paid SocialFaktory plan. Package scanning does not certify the remote service or complete OAuth consent.",
+      "auth": "oauth",
+      "type": "http"
+    }
+  }
+}
